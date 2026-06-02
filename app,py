@@ -1,0 +1,8 @@
+print("hello world")
+
+print("hello world")
+
+def greet(name="Friend"):
+    print(f"Hello, {name}! How are you doing today?")
+
+greet("abhi")
